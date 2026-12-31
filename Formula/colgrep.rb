@@ -1,30 +1,30 @@
 class Colgrep < Formula
   desc "Semantic code search powered by ColBERT"
   homepage "https://github.com/lightonai/next-plaid"
-  version "1.8.6"
+  version "1.8.7"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/lightonai/next-plaid/releases/download/v1.8.6/colgrep-aarch64-apple-darwin.tar.xz"
-      sha256 "c201d3f546cb743d28dd075137696a6c561cb4bb976b6536af8a87dd9a132819"
+      url "https://github.com/lightonai/next-plaid/releases/download/v1.8.7/colgrep-aarch64-apple-darwin.tar.xz"
+      sha256 "aef42f8c74a2d10c9774458d7bc3dd92159ed534ee2b49c678fda19825dee481"
     end
 
     on_intel do
-      url "https://github.com/lightonai/next-plaid/releases/download/v1.8.6/colgrep-x86_64-apple-darwin.tar.xz"
-      sha256 "3b7532f414f2b6dc2395d46cf5f5ea33471e04eba93545c17ceea01c4b45c626"
+      url "https://github.com/lightonai/next-plaid/releases/download/v1.8.7/colgrep-x86_64-apple-darwin.tar.xz"
+      sha256 "d296ac8b60ec9cab3ea386dd17520de69d51fc21db881ce8880bc07a199e94c6"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/lightonai/next-plaid/releases/download/v1.8.6/colgrep-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e68abca005950df9ee20745af8c37f89a2180556f8f8ad0aef12513d3e7d1d34"
+      url "https://github.com/lightonai/next-plaid/releases/download/v1.8.7/colgrep-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "e21c9b1c81906e75b68ad20b941d4342db8bcf1588fbcf2793e567c7c579839d"
     end
 
     on_arm do
-      url "https://github.com/lightonai/next-plaid/releases/download/v1.8.6/colgrep-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "836a71c0af44f13f291e08bcf1828fd5c107d8323161bacf78612b1bfb1338d0"
+      url "https://github.com/lightonai/next-plaid/releases/download/v1.8.7/colgrep-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "f5af0449d7c84cee6f2aefb3aec5b7622db4ca38f312c56688d3d55ce18ae0ab"
     end
   end
 
